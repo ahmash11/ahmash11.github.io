@@ -1,0 +1,175 @@
+%-------------------------
+% Ahmed Al-Mashraie - TPM / HCI Resume | FAANG Level | 1 Page
+%-------------------------
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{microtype}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\usepackage[top=0.35in, bottom=0.35in, left=0.48in, right=0.48in]{geometry}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-6pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{%
+  \item\small{#1\vspace{-2pt}}%
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \small #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \small #2 \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-3pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.16in, label=\textbullet, itemsep=-0.8pt, topsep=0.5pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-3pt}}
+
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+  {\LARGE \textbf{Ahmed Al-Mashraie}} \\[3pt]
+  \small
+  Albany, NY\;$|$\;
+  \href{mailto:ahmed.almashraie@gmail.com}{ahmed.almashraie@gmail.com}\;$|$\;
+  518-888-0115\;$|$\;
+  \href{https://www.linkedin.com/in/ahmed-al-mashraie-37b487354/}{linkedin.com/in/ahmed-al-mashraie-37b487354}\;$|$\;
+  \href{https://github.com/ahmash11}{github.com/ahmash11}\;$|$\;
+  \href{https://mashcreative.cc}{mashcreative.cc}
+\end{center}
+\vspace{-11pt}
+
+%---------- EDUCATION ----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {University at Albany, SUNY}{Albany, NY}
+    {B.S.\ Computer Science, Minor in Informatics, GPA: 3.97/4.0 $|$ Dean's List}{Expected May 2027}
+  \resumeItemListStart
+    \resumeItem{\textbf{Coursework:} Human-Computer Interaction, Software Engineering, Data Structures, Algorithms, Computer Architecture}
+    \resumeItem{\textbf{Fall 2026:} Bayesian Data Analysis \& Signal Processing, Independent Study in Computer Science}
+    \resumeItem{\textbf{Service:} Member, International Student Advisory Council (ISAC), UAlbany $|$ Aug 2026 - Present}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%---------- SKILLS ----------
+\section{Skills}
+\begin{itemize}[leftmargin=0in, label={}, itemsep=0pt, topsep=0pt]
+  \small{
+    \item \textbf{Product \& Program:} Requirements Gathering, Roadmapping, Stakeholder Management, Product Delivery, Agile/Scrum
+    \item \textbf{Research \& Design:} UX Research, Contextual Inquiry, Survey Analysis, Thematic Coding, Figma, Usability Testing, WCAG
+    \item \textbf{NLP / ML:} BERTopic, Transformer Embeddings, UMAP, HDBSCAN, Local LLMs
+    \item \textbf{Technical:} Python, JavaScript, Java, SQL, Flask, REST APIs, React, Node.js, MongoDB, Git, Airtable
+    \item \textbf{Certifications:} Google Project Management Professional Certificate $|$ IRB Human Subjects Research $|$ WCAG Accessibility
+    \item \textbf{Training:} Introduction to Software Product Management (University of Alberta)
+  }
+\end{itemize}
+\vspace{-6pt}
+
+%---------- EXPERIENCE ----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Undergraduate Research Fellow}{Albany, NY}
+    {PEARL Lab, University at Albany $|$ Advisor: Prof.\ Amreeta Chatterjee}{May 2026 - Present}
+  \resumeItemListStart
+    \resumeItem{Led the NLP track of an HCI study: built a pipeline filtering \textbf{371K} Reddit posts into a \textbf{2,296-post} corpus using BERTopic and BAAI/bge-m3 to study student mental health discourse.}
+    \resumeItem{Analyzed survey responses from \textbf{143 students} in an IRB-compliant study of AI-mediated collaboration, cognitive offloading, and peer learning to inform AI collaboration tool design.}
+    \resumeItem{Hand-coded \textbf{252} Reddit posts (\textbf{764} code instances) and organized themes by wellbeing dimension; co-authoring a \textbf{CSCW} manuscript (in preparation).}
+    \resumeItem{Designed and launched the PEARL Lab website to showcase lab research and members (\href{https://pearl-ualbany.github.io/}{\underline{pearl-ualbany.github.io}}).}
+    \resumeItem{Authored and taught a hands-on Python NLP workshop for beginning researchers.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {Student Assistant - Web Development}{Albany, NY}
+    {Community \& Public Service Program (CPSP), University at Albany}{Feb 2026 - Present}
+  \resumeItemListStart
+    \resumeItem{Gathered requirements and built an HTML/CSS/JS/Airtable prototype for a \href{https://www.albany.edu/community-public-service-program/service-opportunities}{\underline{volunteer directory}} intended to serve \textbf{1,200+ students}; collaborated with campus stakeholders on delivery.}
+    \resumeItem{Completed and populated the directory in Drupal using the structure university developers built from my prototype; collaborated with OCM to launch the \href{https://www.albany.edu/community-public-service-program/request-a-workshop-or-visit}{\underline{Request a Workshop or Visit}} webpage.}
+    \resumeItem{Improved accessibility across 5 courses serving approximately 500 students using WAVE; earned a Certificate of Leadership.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {Founder \& President}{Albany, NY}
+    {UAlbany International Students Network (UISN)}{Jan 2026 - Present}
+  \resumeItemListStart
+    \resumeItem{Founded a student organization in one semester: wrote its constitution, recruited a \textbf{15-member board}, and secured university recognition and ISSS sponsorship.}
+    \resumeItem{Planned programming with ISSS and Counseling Services; co-launched an International Ambassador Program with university stakeholders.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {Student Assistant - Student Services Center}{Albany, NY}
+    {University at Albany $|$ Financial Aid and Billing}{May 2025 - Present}
+  \resumeItemListStart
+    \resumeItem{Handled \textbf{100+} weekly inquiries under FERPA; supervisor feedback and Cisco Finesse reporting indicated 15\% lower resolution time and 92\%+ satisfaction.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%---------- PROJECTS ----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\textbf{MediTrust: Digital Pharmacist App} $|$ \emph{Figma, UX Research, Universal Design} $|$ \href{https://viola-radius-62134035.figma.site/}{\underline{Prototype}}}{}
+  \resumeItemListStart
+    \resumeItem{Conducted contextual inquiries with \textbf{5} older adults, competitive analysis (WebMD, Medisafe), and prototype usability tests with \textbf{4} additional participants; identified after-hours pill identification as the core safety gap.}
+    \resumeItem{Designed a scan/voice interface with Safe/Unsafe verification, large touch targets, and one-tap SOS using Universal Design.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{LumiTrack: Course Roadmap Planner} $|$ \emph{Python, Flask, JavaScript, vis.js} $|$ \href{https://ahmash11.github.io/LumiTrack/}{\underline{Live}}}{}
+  \resumeItemListStart
+    \resumeItem{Built a course planner to help students navigate prerequisites: DAG-based validation (Kahn's algorithm, O(V+E)), REST API, and interactive vis.js graphs; scoped and shipped the MVP solo.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{CoreCompute: CS Learning Platform} $|$ \emph{React, Node.js, Express, MongoDB, JWT} $|$ \href{https://github.com/YHaraziii/CoreCompute_418Y}{\underline{GitHub}}}{}
+  \resumeItemListStart
+    \resumeItem{Led architecture and built the admin portal for a team-developed MERN learning platform with visual roadmaps, knowledge gap analysis, gamified progress tracking, and JWT/bcrypt authentication.}
+  \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Latibule: Reflective Journal App} $|$ \emph{JavaScript, SVG, LocalStorage} $|$ \href{https://ahmash11.github.io/Latibule/}{\underline{Live}}}{}
+  \resumeItemListStart
+    \resumeItem{Designed a journaling app to encourage consistent writing through real-time SVG tree growth and localStorage persistence.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}
